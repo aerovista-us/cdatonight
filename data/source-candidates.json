@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-24T02:55:32.414Z",
+  "generatedAt": "2026-12-03T18:15:38.424Z",
   "candidates": [
     {
       "domain": "prairiefallsgolfclub.com",
       "name": "The Club at Prairie Falls",
       "url": "https://www.prairiefallsgolfclub.com/",
       "status": "review-ready",
-      "score": 66,
+      "score": 72,
       "firstSeen": "2026-08-23T19:38:53.477Z",
-      "lastSeen": "2026-11-01T02:16:49.013Z",
+      "lastSeen": "2026-12-03T18:15:38.424Z",
       "evidence": [
         {
           "signature": "visit-cda|organizer|https://www.prairiefallsgolfclub.com/|Stage Takeover ft. Last Chance Band",
@@ -97,6 +97,14 @@
           "kind": "organizer",
           "url": "https://www.prairiefallsgolfclub.com/",
           "eventTitle": "Comedy Night at the Club"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.prairiefallsgolfclub.com/|New Years Eve feat. Gigawatt 80s Band",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.prairiefallsgolfclub.com/",
+          "eventTitle": "New Years Eve feat. Gigawatt 80s Band"
         }
       ]
     },
@@ -105,9 +113,9 @@
       "name": "The Coeur d&#8217;Alene Resort",
       "url": "https://www.cdaresort.com/",
       "status": "review-ready",
-      "score": 54,
+      "score": 66,
       "firstSeen": "2026-08-23T00:16:20.706Z",
-      "lastSeen": "2026-11-15T21:04:37.054Z",
+      "lastSeen": "2026-12-03T18:15:38.424Z",
       "evidence": [
         {
           "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Resort&#8217;s 40th Anniversary Celebration",
@@ -180,6 +188,22 @@
           "kind": "organizer",
           "url": "https://www.cdaresort.com/",
           "eventTitle": "Beverly&#8217;s Leonetti Cellar & FIGGINS Wine Dinner"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Hot Winter Nights 2026",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Hot Winter Nights 2026"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort"
         }
       ]
     },
@@ -505,6 +529,44 @@
       ]
     },
     {
+      "domain": "eagles486.com",
+      "name": "CDA Eagles #486",
+      "url": "https://eagles486.com/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2026-12-03T18:15:38.424Z",
+      "lastSeen": "2026-12-03T18:15:38.424Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://eagles486.com/|NYE “Bling it On” Bash @ CDA Eagles w/Heather King Band",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://eagles486.com/",
+          "eventTitle": "NYE “Bling it On” Bash @ CDA Eagles w/Heather King Band"
+        }
+      ]
+    },
+    {
+      "domain": "hospiceofnorthidaho.org",
+      "name": "Hospice of North Idaho",
+      "url": "https://www.hospiceofnorthidaho.org/news/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2026-12-03T18:15:38.424Z",
+      "lastSeen": "2026-12-03T18:15:38.424Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://www.hospiceofnorthidaho.org/news/|45th Annual Tree Lighting Ceremony",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.hospiceofnorthidaho.org/news/",
+          "eventTitle": "45th Annual Tree Lighting Ceremony"
+        }
+      ]
+    },
+    {
       "domain": "panhandlekiwanis.org",
       "name": "Panhandle Kiwanis",
       "url": "https://www.panhandlekiwanis.org/",
@@ -520,6 +582,25 @@
           "kind": "organizer",
           "url": "https://www.panhandlekiwanis.org/",
           "eventTitle": "The 2026 Taste of Coeur d&#8217;Alene"
+        }
+      ]
+    },
+    {
+      "domain": "papasholidaylights.com",
+      "name": "Papa&#8217;s Holiday Lights LLC",
+      "url": "http://www.papasholidaylights.com/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2026-12-03T18:15:38.424Z",
+      "lastSeen": "2026-12-03T18:15:38.424Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|http://www.papasholidaylights.com/|North Idaho&#8217;s North Pole! A magical experience.",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "http://www.papasholidaylights.com/",
+          "eventTitle": "North Idaho&#8217;s North Pole! A magical experience."
         }
       ]
     },
