@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:15:38.424Z",
+  "generatedAt": "2026-12-09T17:58:22.753Z",
   "candidates": [
     {
       "domain": "prairiefallsgolfclub.com",
@@ -563,6 +563,25 @@
           "kind": "organizer",
           "url": "https://www.hospiceofnorthidaho.org/news/",
           "eventTitle": "45th Annual Tree Lighting Ceremony"
+        }
+      ]
+    },
+    {
+      "domain": "noego.live",
+      "name": "No Ego Nights",
+      "url": "https://noego.live/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2026-12-09T17:58:22.753Z",
+      "lastSeen": "2026-12-09T17:58:22.753Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://noego.live/|No Ego Nights: New Year’s Eve",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://noego.live/",
+          "eventTitle": "No Ego Nights: New Year’s Eve"
         }
       ]
     },
