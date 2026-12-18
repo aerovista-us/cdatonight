@@ -1,126 +1,6 @@
 {
-  "generatedAt": "2026-12-18T05:32:15.759Z",
+  "generatedAt": "2026-12-18T20:36:02.903Z",
   "events": [
-    {
-      "id": "auto-cda-casino-touchdown-thursdays-eac71e08",
-      "title": "Touchdown Thursdays",
-      "startsAt": "2026-12-18T01:00:00.000Z",
-      "endsAt": "2026-12-18T05:00:00.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/touchdown-thursdays/2026-12-17/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-15T12:45:21.232Z",
-      "note": "&lt;p&gt;Catch the game & the Coeur Rewards! On Thursdays, starting September 3rd, 2026 - December 24th, 2026 and from January 7th, 2027 - January 28th, 2027 enjoy these incredible rewards from 5 PM - 9 PM. 2X Point Mult"
-    },
-    {
-      "id": "auto-litefeet-no-limits-dance-every-thursday-cbed8f82",
-      "title": "No Limits Dance Every Thursday",
-      "startsAt": "2026-12-18T02:00:00.000Z",
-      "endsAt": "2026-12-18T07:00:00.000Z",
-      "venue": "LiteFeet Dance",
-      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
-      "category": [
-        "nightlife",
-        "family"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/no-limits-dance-every-thursday/2026-12-17/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-17T20:36:33.821Z",
-      "note": "&lt;p&gt;Join us for an amazing, all ages, all skill levels dance party that removes the barriers between you and dance! At 6:00 we have Line Dancing and Beginner West Coast&hellip;&lt;/p&gt;\\n"
-    },
-    {
-      "id": "auto-cda-casino-pastiche-f7835dc6",
-      "title": "Pastiche",
-      "startsAt": "2026-12-18T08:00:00.000Z",
-      "endsAt": "2026-12-19T07:59:59.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "live-music",
-        "nightlife",
-        "date-night"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/pastiche-6/2026-12-18/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-15T12:45:21.232Z",
-      "note": "&lt;p&gt;Nighthawk Lounge December 18th & 19th | 8:30 PM - 12:30 AM Get ready to get your GROOVE on with this pop, rock, funky cover band, playing hits from the 70’s to the present. Live music. No cover charge. Must be 2"
-    },
-    {
-      "id": "auto-cda-casino-cris-lucas-c4f31704",
-      "title": "Cris Lucas",
-      "startsAt": "2026-12-18T08:00:00.000Z",
-      "endsAt": "2026-12-19T07:59:59.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "nightlife",
-        "family"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/cris-lucas-6/2026-12-18/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-16T23:05:25.859Z",
-      "note": "&lt;p&gt;Chinook Lounge December 18th & 19th | 6 PM - 9:30 PM Cristopher Lucas played his first show ever at New York\\'s \"The Bitter End\" in the Summer of 1991. After numerous circumnavigations of North America and a few"
-    },
-    {
-      "id": "auto-pinots-cda-take-home-paint-kits-6853351a",
-      "title": "Take Home Paint Kits",
-      "startsAt": "2026-12-18T13:00:00.000Z",
-      "endsAt": "2026-12-18T21:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$31",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Sign up for Fri Dec 18, 2026 1:00-9:30PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
-      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-f8272007",
-      "title": "Open Studio at Pinot's Palette",
-      "startsAt": "2026-12-18T13:00:00.000Z",
-      "endsAt": "2026-12-18T18:00:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$21",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/942519",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Fri Dec 18, 2026 1:00-6:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
     {
       "id": "auto-pinots-cda-dawn-of-winter-adfb03a6",
       "title": "Dawn of Winter",
@@ -197,28 +77,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/friday-night-line-dancing-at-the-nashville-north-2/2026-12-18/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-09T01:53:25.565Z",
-      "note": "Join us for Beginner Country Line Dancing Lessons every Friday at the Nashville North from 7:30 to 8:30 in Stateline Idaho! Class is just $10 a person, and then Dance All Night Long with amazing drinks!"
-    },
-    {
-      "id": "auto-pinots-cda-available-for-private-event-fc5bd484",
-      "title": "Available for Private Event",
-      "startsAt": "2026-12-19T08:00:00.000Z",
-      "endsAt": "2026-12-19T23:00:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$42",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/906395",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Sat Dec 19, 2026 8:00-11:00PM - Available for Private Event. Join the paint and sip party at this Coeur d'Alene , ID studio."
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
+      "note": "&lt;p&gt;Join us for Beginner Country Line Dancing Lessons every Friday at the Nashville North from 7:30 to 8:30 in Stateline Idaho! Class is just $10 a person, and then Dance&hellip;&lt;/p&gt;\\n"
     },
     {
       "id": "auto-cda-casino-pastiche-aafd2135",
@@ -242,24 +102,23 @@
       "note": "&lt;p&gt;Nighthawk Lounge December 18th & 19th | 8:30 PM - 12:30 AM Get ready to get your GROOVE on with this pop, rock, funky cover band, playing hits from the 70’s to the present. Live music. No cover charge. Must be 2"
     },
     {
-      "id": "auto-pinots-cda-let-it-snow-12f453db",
-      "title": "Let It Snow!",
-      "startsAt": "2026-12-19T12:00:00.000Z",
-      "endsAt": "2026-12-19T13:45:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "id": "auto-cda-casino-last-chance-minis-bingo-a4733b5c",
+      "title": "Last Chance Minis Bingo",
+      "startsAt": "2026-12-19T08:00:00.000Z",
+      "endsAt": "2026-12-20T07:59:59.000Z",
+      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
+      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
       "category": [
         "community"
       ],
-      "cost": "paid",
-      "priceLabel": "$32",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/929807",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Sat Dec 19, 2026 12:00-1:45PM - Let It Snow!. Join the paint and sip party at this Coeur d'Alene , ID studio."
+      "cost": "unknown",
+      "status": "unknown",
+      "sourceId": "cda-casino",
+      "sourceUrl": "https://www.cdacasino.com/event/last-chance-minis-bingo-2/",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
+      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
+      "note": "&lt;p&gt;Last Chance Minis Bingo 3rd set of minis will be played to the end of the regular session. Saturday, December 19th Matinee Session Admission Opens | 10:30 AM Session Begins | 12 PM Last Chance Minis | Regular Se"
     },
     {
       "id": "auto-pinots-cda-frosty-lights-c2df907c",
@@ -380,8 +239,8 @@
       "note": "&lt;p&gt;Craft your first dance. Join us at the LiteFeet Dance Hive for a free first-dance workshop made for bridal couples. We\\'ll help you pick a song, build simple choreography that fits your dress and your skill, and"
     },
     {
-      "id": "auto-litefeet-swingin-saturday-dance-lessons-at-the-nashville-north-897596fa",
-      "title": "Swingin’ Saturday Dance Lessons at the Nashville North",
+      "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-8991521a",
+      "title": "Swingin&#8217; Saturday Dance Lessons at the Nashville North",
       "startsAt": "2026-12-20T03:30:00.000Z",
       "endsAt": "2026-12-20T04:30:00.000Z",
       "venue": "The Nashville North",
@@ -397,27 +256,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/swingin-saturday-dance-lessons-at-the-nashville-north/2026-12-19/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
       "note": "Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is just $10, and then dance "
-    },
-    {
-      "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-8991521a",
-      "title": "Swingin&#8217; Saturday Dance Lessons at the Nashville North",
-      "startsAt": "2026-12-20T03:30:00.000Z",
-      "endsAt": "2026-12-20T04:30:00.000Z",
-      "venue": "The Nashville North",
-      "address": "6361 W Seltice Way, Post Falls, ID, 83854",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/swingin-saturday-dance-lessons-at-the-nashville-north/2026-12-19/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "&lt;p&gt;Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is&hellip;&lt;/p&gt"
     },
     {
       "id": "auto-pinots-cda-snowman-s-best-friend-7242f405",
@@ -499,7 +339,7 @@
       "sourceUrl": "https://coeurdalene.org/events/the-darkest-night-of-the-beer-bombastic-brewing-10th-anniversary-party/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4081%20W.%20Riverbend%20Ave.%2C%20Post%20Falls%2C%2083854",
       "sourceLabel": "Visit Coeur d'Alene",
-      "verifiedAt": "2026-12-18T05:32:15.759Z",
+      "verifiedAt": "2026-12-18T20:36:02.903Z",
       "note": "&lt;p&gt;Bombastic Brewing is celebrating its 10th anniversary with an evening of craft brew, hearty appetizers and live music. Celebrate the release of a special Tenth Anniversary Barrel-Aged Blend and experience exclus"
     },
     {
@@ -539,8 +379,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/mix-tape-monday-dance-lessons-and-dance-social/2026-12-21/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Dance off those Monday Blues, and get ready for your new favorite night of the week! Monday’s theme: Musicality and Connection! Join us every Monday! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
+      "note": "Dance off those Monday Blues, and get ready for your new favorite night of the week! Monday&#8217;s theme: Musicality and Connection! Join us every Monday! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027"
     },
     {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-ebaa8248",
@@ -583,26 +423,6 @@
       "note": "Sign up for Tue Dec 22, 2026 3:30-5:00PM - Cotton Candy Winter Dreams. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
-      "id": "auto-pinots-cda-mr-snowman-64dbf193",
-      "title": "Mr. Snowman",
-      "startsAt": "2026-12-22T19:00:00.000Z",
-      "endsAt": "2026-12-22T21:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$41",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/940601",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Tue Dec 22, 2026 7:00-9:30PM - Mr. Snowman. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-7e41dd85",
       "title": "Open Studio at Pinot's Palette",
       "startsAt": "2026-12-22T19:00:00.000Z",
@@ -623,23 +443,24 @@
       "note": "Sign up for Tue Dec 22, 2026 7:00-9:30PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
-      "id": "auto-litefeet-adrenaline-line-dancing-lessons-and-social-every-tuesday-558440e1",
-      "title": "AdrenaLINE – Line Dancing Lessons and Social Every Tuesday",
-      "startsAt": "2026-12-23T02:00:00.000Z",
-      "endsAt": "2026-12-23T06:00:00.000Z",
-      "venue": "LiteFeet Dance",
-      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
+      "id": "auto-pinots-cda-mr-snowman-64dbf193",
+      "title": "Mr. Snowman",
+      "startsAt": "2026-12-22T19:00:00.000Z",
+      "endsAt": "2026-12-22T21:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
       "category": [
         "community"
       ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2026-12-22/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "cost": "paid",
+      "priceLabel": "$41",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/940601",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-02T13:55:36.186Z",
+      "note": "Sign up for Tue Dec 22, 2026 7:00-9:30PM - Mr. Snowman. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-litefeet-adrenaline-8211-line-dancing-lessons-and-social-every-tues-f057582e",
@@ -657,8 +478,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2026-12-22/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "&lt;p&gt;Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec&hellip;&lt;/p&gt;\\n"
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
+      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
     },
     {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-938a1b4c",
@@ -938,8 +759,8 @@
       "note": "Sign up for Sat Dec 26, 2026 7:30-9:45PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
-      "id": "auto-litefeet-swingin-saturday-dance-lessons-at-the-nashville-north-e96e8da2",
-      "title": "Swingin’ Saturday Dance Lessons at the Nashville North",
+      "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-dffd29f5",
+      "title": "Swingin&#8217; Saturday Dance Lessons at the Nashville North",
       "startsAt": "2026-12-27T03:30:00.000Z",
       "endsAt": "2026-12-27T04:30:00.000Z",
       "venue": "The Nashville North",
@@ -955,27 +776,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/swingin-saturday-dance-lessons-at-the-nashville-north/2026-12-26/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
+      "verifiedAt": "2026-12-18T20:34:32.667Z",
       "note": "Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is just $10, and then dance "
-    },
-    {
-      "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-dffd29f5",
-      "title": "Swingin&#8217; Saturday Dance Lessons at the Nashville North",
-      "startsAt": "2026-12-27T03:30:00.000Z",
-      "endsAt": "2026-12-27T04:30:00.000Z",
-      "venue": "The Nashville North",
-      "address": "6361 W Seltice Way, Post Falls, ID, 83854",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/swingin-saturday-dance-lessons-at-the-nashville-north/2026-12-26/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is&hellip;"
     },
     {
       "id": "auto-pinots-cda-aurora-through-the-trees-b726b3d6",
@@ -1098,25 +900,6 @@
       "note": "Sign up for Tue Dec 29, 2026 6:30-8:30PM - A Romantic Row. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
-      "id": "auto-litefeet-adrenaline-line-dancing-lessons-and-social-every-tuesday-ff590729",
-      "title": "AdrenaLINE – Line Dancing Lessons and Social Every Tuesday",
-      "startsAt": "2026-12-30T02:00:00.000Z",
-      "endsAt": "2026-12-30T06:00:00.000Z",
-      "venue": "LiteFeet Dance",
-      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2026-12-29/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
-    },
-    {
       "id": "auto-litefeet-adrenaline-8211-line-dancing-lessons-and-social-every-tues-ba4094fa",
       "title": "AdrenaLINE &#8211; Line Dancing Lessons and Social Every Tuesday",
       "startsAt": "2026-12-30T02:00:00.000Z",
@@ -1235,25 +1018,6 @@
       "note": "Sign up for Thu Dec 31, 2026 7:00-9:00PM - Violet Stardust . Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
-      "id": "auto-litefeet-mission-midnight-new-year-s-eve-spy-party-711ecdf0",
-      "title": "Mission: Midnight – New Year’s Eve Spy Party",
-      "startsAt": "2027-01-01T03:00:00.000Z",
-      "endsAt": "2027-01-01T08:30:00.000Z",
-      "venue": "LiteFeet Dance",
-      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
-      "category": [
-        "outdoors"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/mission-midnight-new-years-eve-spy-party/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "&lt;p&gt;Ring in 2027 undercover at the LiteFeet Dance Hive! Mission: Midnight is a New Year\\'s Eve spy party: dancing, a poker room, a dance lesson and a spy mystery to solve before the clock strikes twelve. Doors 7 PMP"
-    },
-    {
       "id": "auto-litefeet-mission-midnight-new-year-8217-s-eve-spy-party-e4e22e69",
       "title": "Mission: Midnight – New Year&#8217;s Eve Spy Party",
       "startsAt": "2027-01-01T03:00:00.000Z",
@@ -1290,27 +1054,6 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-17T05:59:48.728Z",
       "note": "Join us for Beginner Country Line Dancing Lessons every Friday at the Nashville North from 7:30 to 8:30 in Stateline Idaho! Class is just $10 a person, and then Dance All Night Long with amazing drinks!"
-    },
-    {
-      "id": "auto-litefeet-swingin-saturday-dance-lessons-at-the-nashville-north-21783d0e",
-      "title": "Swingin’ Saturday Dance Lessons at the Nashville North",
-      "startsAt": "2027-01-03T03:30:00.000Z",
-      "endsAt": "2027-01-03T04:30:00.000Z",
-      "venue": "The Nashville North",
-      "address": "6361 W Seltice Way, Post Falls, ID, 83854",
-      "category": [
-        "live-music",
-        "nightlife",
-        "date-night"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/swingin-saturday-dance-lessons-at-the-nashville-north/2027-01-02/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-18T05:30:51.113Z",
-      "note": "Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is just $10, and then dance "
     },
     {
       "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-c61a8227",
