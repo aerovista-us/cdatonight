@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:23:28.617Z",
+  "generatedAt": "2026-12-19T19:51:47.872Z",
   "events": [
     {
       "id": "auto-litefeet-friday-night-line-dancing-at-the-nashville-north-b6c6403b",
@@ -59,26 +59,6 @@
       "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
       "verifiedAt": "2026-12-18T20:34:32.667Z",
       "note": "&lt;p&gt;Last Chance Minis Bingo 3rd set of minis will be played to the end of the regular session. Saturday, December 19th Matinee Session Admission Opens | 10:30 AM Session Begins | 12 PM Last Chance Minis | Regular Se"
-    },
-    {
-      "id": "auto-pinots-cda-take-home-paint-kits-34e4d89d",
-      "title": "Take Home Paint Kits",
-      "startsAt": "2026-12-19T15:30:00.000Z",
-      "endsAt": "2026-12-19T21:45:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$31",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-19T05:22:27.204Z",
-      "note": "Sign up for Sat Dec 19, 2026 3:30-9:45PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-pinots-cda-frosty-lights-c2df907c",
@@ -239,6 +219,26 @@
       "note": "&lt;p&gt;Dance with us every Saturday from 7:30 to 8:30 at the Nashville North! All levels dance lessons start with basics before progressing into amazing intermediate and advanced combinations! Class is&hellip;&lt;/p&gt"
     },
     {
+      "id": "auto-pinots-cda-take-home-paint-kits-6103d67b",
+      "title": "Take Home Paint Kits",
+      "startsAt": "2026-12-20T11:00:00.000Z",
+      "endsAt": "2026-12-20T21:00:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$31",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-19T19:51:47.872Z",
+      "note": "Sign up for Sun Dec 20, 2026 11:00-9:00PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
       "id": "auto-pinots-cda-snowman-s-best-friend-7242f405",
       "title": "Snowman’s Best Friend",
       "startsAt": "2026-12-20T11:00:00.000Z",
@@ -362,26 +362,6 @@
       "note": "Dance off those Monday Blues, and get ready for your new favorite night of the week! Monday’s theme: Musicality and Connection! Join us every Monday! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
     },
     {
-      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-ebaa8248",
-      "title": "Open Studio at Pinot's Palette",
-      "startsAt": "2026-12-22T13:00:00.000Z",
-      "endsAt": "2026-12-22T16:00:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$21",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/942518",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-16T23:05:25.859Z",
-      "note": "Sign up for Tue Dec 22, 2026 1:00-4:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
       "id": "auto-pinots-cda-cotton-candy-winter-dreams-f8eb715d",
       "title": "Cotton Candy Winter Dreams",
       "startsAt": "2026-12-22T15:30:00.000Z",
@@ -400,6 +380,26 @@
       "sourceLabel": "Pinot's Palette Coeur d'Alene",
       "verifiedAt": "2026-12-02T13:55:36.186Z",
       "note": "Sign up for Tue Dec 22, 2026 3:30-5:00PM - Cotton Candy Winter Dreams. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-296722ed",
+      "title": "Open Studio at Pinot's Palette",
+      "startsAt": "2026-12-22T15:30:00.000Z",
+      "endsAt": "2026-12-22T17:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$21",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/942518",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-19T19:51:47.872Z",
+      "note": "Sign up for Tue Dec 22, 2026 3:30-5:30PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-pinots-cda-mr-snowman-64dbf193",
@@ -498,6 +498,26 @@
       "sourceLabel": "Pinot's Palette Coeur d'Alene",
       "verifiedAt": "2026-12-02T13:55:36.186Z",
       "note": "Sign up for Wed Dec 23, 2026 1:00-4:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-8046a700",
+      "title": "Open Studio at Pinot's Palette",
+      "startsAt": "2026-12-23T19:00:00.000Z",
+      "endsAt": "2026-12-23T21:00:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$21",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/955112",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-19T19:51:47.872Z",
+      "note": "Sign up for Wed Dec 23, 2026 7:00-9:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-pinots-cda-my-sweet-treat-62917282",
