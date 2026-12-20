@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:08:45.997Z",
+  "generatedAt": "2026-12-20T05:12:16.361Z",
   "events": [
     {
       "id": "auto-litefeet-dance-uplifted-saturdays-34a2e2ab",
@@ -19,46 +19,6 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-19T23:07:35.769Z",
       "note": "&lt;p&gt;Join us every Saturday morning in December for Dance Uplifted at the LiteFeet Dance Hive! 10 AM–12 PM: a progressive lifts series. Two hours of lifts each Saturday, starting with the foundations and building up "
-    },
-    {
-      "id": "auto-pinots-cda-a-frosty-flurry-0af28f24",
-      "title": "A Frosty Flurry",
-      "startsAt": "2026-12-19T19:30:00.000Z",
-      "endsAt": "2026-12-19T21:45:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$39",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/929740",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Sat Dec 19, 2026 7:30-9:45PM - A Frosty Flurry. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
-      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-813f45cf",
-      "title": "Open Studio at Pinot's Palette",
-      "startsAt": "2026-12-19T19:30:00.000Z",
-      "endsAt": "2026-12-19T21:45:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$21",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/935857",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-09T01:53:25.565Z",
-      "note": "Sign up for Sat Dec 19, 2026 7:30-9:45PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-litefeet-free-first-dance-wedding-workshop-26059adb",
