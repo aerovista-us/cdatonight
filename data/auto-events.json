@@ -1,26 +1,6 @@
 {
-  "generatedAt": "2026-12-21T23:05:40.007Z",
+  "generatedAt": "2026-12-22T06:48:43.810Z",
   "events": [
-    {
-      "id": "auto-pinots-cda-starry-night-under-the-moon-263d31e7",
-      "title": "Starry Night Under the Moon",
-      "startsAt": "2026-12-21T18:30:00.000Z",
-      "endsAt": "2026-12-21T20:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$39",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/929745",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-02T13:55:36.186Z",
-      "note": "Sign up for Mon Dec 21, 2026 6:30-8:30PM - Starry Night Under the Moon. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
     {
       "id": "auto-litefeet-fundamental-monday-dance-lessons-and-dance-social-0b680753",
       "title": "FUNdamental Monday Dance Lessons and Dance Social",
@@ -1009,6 +989,46 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-21T23:04:13.651Z",
       "note": "&lt;p&gt;Join us for Beginner Country Line Dancing Lessons every Friday at the Nashville North from 7:30 to 8:30 in Stateline Idaho! Class is just $10 a person, and then Dance&hellip;&lt;/p&gt;\\n"
+    },
+    {
+      "id": "auto-pinots-cda-available-for-private-event-95b8ac6d",
+      "title": "Available for Private Event",
+      "startsAt": "2027-01-02T08:00:00.000Z",
+      "endsAt": "2027-01-02T23:00:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$33",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/74806",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-22T06:48:43.810Z",
+      "note": "Sign up for Sat Jan 02, 2027 8:00-11:00PM - Available for Private Event. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-pinots-cda-my-wish-685dba79",
+      "title": "My Wish",
+      "startsAt": "2027-01-02T13:00:00.000Z",
+      "endsAt": "2027-01-02T14:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$33",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/942550",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-22T06:48:43.810Z",
+      "note": "Sign up for Sat Jan 02, 2027 1:00-2:30PM - My Wish. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-litefeet-swingin-saturday-dance-lessons-at-the-nashville-north-21783d0e",
