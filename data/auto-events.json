@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-23T21:23:19.083Z",
+  "generatedAt": "2026-12-24T06:16:16.914Z",
   "events": [
-    {
-      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-8046a700",
-      "title": "Open Studio at Pinot's Palette",
-      "startsAt": "2026-12-23T19:00:00.000Z",
-      "endsAt": "2026-12-23T21:00:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$21",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/955112",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-19T19:51:47.872Z",
-      "note": "Sign up for Wed Dec 23, 2026 7:00-9:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
-      "id": "auto-pinots-cda-my-sweet-treat-62917282",
-      "title": "My Sweet Treat!",
-      "startsAt": "2026-12-23T19:00:00.000Z",
-      "endsAt": "2026-12-23T21:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$41",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/893313",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-23T06:09:17.944Z",
-      "note": "Sign up for Wed Dec 23, 2026 7:00-9:30PM - My Sweet Treat!. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
     {
       "id": "auto-litefeet-west-coast-swing-lessons-038-social-dance-post-falls-id-d60f8ea5",
       "title": "West Coast Swing Lessons &#038; Social Dance – Post Falls ID",
@@ -79,6 +39,26 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-23T21:21:58.569Z",
       "note": "&lt;p&gt;Level Up your Modern Country Swing Dancing, by enhancing your connection, technique, timing, musicality and creativity Every Wednesday from 7:00-8:00, and then feel free to jump into the West Coast&hellip;&lt;/p"
+    },
+    {
+      "id": "auto-pinots-cda-take-home-paint-kits-a818ff28",
+      "title": "Take Home Paint Kits",
+      "startsAt": "2026-12-24T14:30:00.000Z",
+      "endsAt": "2026-12-24T16:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$31",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-24T06:16:16.914Z",
+      "note": "Sign up for Thu Dec 24, 2026 2:30-4:30PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-pinots-cda-winter-wishes-6c110dd3",
@@ -897,6 +877,46 @@
       "note": "Sign up for Sun Jan 03, 2027 12:00-1:30PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
+      "id": "auto-pinots-cda-klimt-style-dragonfly-76844cb0",
+      "title": "Klimt Style Dragonfly",
+      "startsAt": "2027-01-03T15:00:00.000Z",
+      "endsAt": "2027-01-03T17:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$41",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/944105",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-24T06:16:16.914Z",
+      "note": "Sign up for Sun Jan 03, 2027 3:00-5:30PM - Klimt Style Dragonfly. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-9713eec9",
+      "title": "Open Studio at Pinot's Palette",
+      "startsAt": "2027-01-04T13:00:00.000Z",
+      "endsAt": "2027-01-04T16:00:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$21",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/942574",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-24T06:16:16.914Z",
+      "note": "Sign up for Mon Jan 04, 2027 1:00-4:00PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
       "id": "auto-litefeet-fundamental-monday-dance-lessons-and-dance-social-1b1b0b84",
       "title": "FUNdamental Monday Dance Lessons and Dance Social",
       "startsAt": "2027-01-05T02:00:00.000Z",
@@ -915,6 +935,26 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-23T21:21:58.569Z",
       "note": "Dance off those Monday Blues, and get ready for your new favorite night of the week! Monday&#8217;s theme: Musicality and Connection! Join us every Monday! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027"
+    },
+    {
+      "id": "auto-pinots-cda-good-as-gold-2fea6c68",
+      "title": "Good as Gold",
+      "startsAt": "2027-01-05T18:30:00.000Z",
+      "endsAt": "2027-01-05T20:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$39",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/942545",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-24T06:16:16.914Z",
+      "note": "Sign up for Tue Jan 05, 2027 6:30-8:30PM - Good as Gold. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-litefeet-kids-and-teens-hip-hop-classes-59d48a08",
