@@ -1,84 +1,6 @@
 {
-  "generatedAt": "2026-12-26T06:05:30.721Z",
+  "generatedAt": "2026-12-26T20:10:50.244Z",
   "events": [
-    {
-      "id": "auto-cda-casino-touchdown-thursdays-fa700913",
-      "title": "Touchdown Thursdays",
-      "startsAt": "2026-12-25T01:00:00.000Z",
-      "endsAt": "2026-12-25T05:00:00.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/touchdown-thursdays/2026-12-24/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-23T21:21:58.569Z",
-      "note": "&lt;p&gt;Catch the game & the Coeur Rewards! On Thursdays, starting September 3rd, 2026 - December 24th, 2026 and from January 7th, 2027 - January 28th, 2027 enjoy these incredible rewards from 5 PM - 9 PM. 2X Point Mult"
-    },
-    {
-      "id": "auto-cda-casino-classic-christmas-dinner-550a4472",
-      "title": "Classic Christmas Dinner",
-      "startsAt": "2026-12-25T08:00:00.000Z",
-      "endsAt": "2026-12-26T07:59:59.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "food-drink",
-        "outdoors",
-        "date-night"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/classic-christmas-dinner/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-23T21:21:58.569Z",
-      "note": "&lt;p&gt;Available at Red Tail Classic Christmas Dinner | $22 Bourbon maple glazed ham with mashed potatoes, brown gravy, stuffing, chef’s choice of vegetable, and a roll. Comes with a garden salad and choice of dressing"
-    },
-    {
-      "id": "auto-cda-casino-chocolate-flourless-cake-06f63dc2",
-      "title": "Chocolate Flourless Cake",
-      "startsAt": "2026-12-25T08:00:00.000Z",
-      "endsAt": "2026-12-26T07:59:59.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/chocolate-flourless-cake/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-24T21:19:25.452Z",
-      "note": "&lt;p&gt;Available at Red Tail Chocolate Flourless Cake | $8.95 A rich chocolate flourless torte topped with a layer of chocolate ganache. Christmas Day and New Year’s Eve See venue for hours.&lt;/p&gt;\\n"
-    },
-    {
-      "id": "auto-litefeet-friday-night-line-dancing-at-the-nashville-north-e34c1272",
-      "title": "Friday Night Line Dancing at the Nashville North",
-      "startsAt": "2026-12-26T03:30:00.000Z",
-      "endsAt": "2026-12-26T04:30:00.000Z",
-      "venue": "The Nashville North",
-      "address": "6361 W Seltice Way, Post Falls, ID, 83854",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "litefeet",
-      "sourceUrl": "https://mylitefeet.com/classes/friday-night-line-dancing-at-the-nashville-north-2/2026-12-25/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=6361%20W%20Seltice%20Way%2C%20Post%20Falls%2C%20ID%2C%2083854",
-      "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-25T21:20:49.980Z",
-      "note": "&lt;p&gt;Join us for Beginner Country Line Dancing Lessons every Friday at the Nashville North from 7:30 to 8:30 in Stateline Idaho! Class is just $10 a person, and then Dance&hellip;&lt;/p&gt;\\n"
-    },
     {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-85b548bb",
       "title": "Open Studio at Pinot's Palette",
@@ -197,6 +119,25 @@
       "sourceLabel": "Pinot's Palette Coeur d'Alene",
       "verifiedAt": "2026-12-13T06:28:07.552Z",
       "note": "Sign up for Sat Dec 26, 2026 7:30-9:45PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-cda-casino-80-000-snow-me-the-money-giveaway-14ab9e02",
+      "title": "$80,000 Snow Me the Money Giveaway",
+      "startsAt": "2026-12-27T03:00:00.000Z",
+      "endsAt": "2026-12-27T03:00:00.000Z",
+      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
+      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
+      "category": [
+        "community"
+      ],
+      "cost": "unknown",
+      "status": "unknown",
+      "sourceId": "cda-casino",
+      "sourceUrl": "https://www.cdacasino.com/event/80000-snow-me-the-money-giveaway/2026-12-26/",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
+      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
+      "verifiedAt": "2026-12-26T20:09:48.016Z",
+      "note": "&lt;p&gt;$30,000 SATURDAY, DECEMBER 12th | 7 PM On December 12th, holiday shop on us—60 winners of $500 Cash! $50,000 SATURDAY, DECEMBER 26th | 7 PM On December 26th, you could win your pick of Cash or Extra Play Cash – "
     },
     {
       "id": "auto-litefeet-swingin-saturday-dance-lessons-at-the-nashville-north-e96e8da2",
@@ -571,7 +512,7 @@
       "sourceUrl": "https://coeurdalene.org/events/new-years-eve-feat-gigawatt-80s-band/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=3200%20N%20Spokane%20St%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "Visit Coeur d'Alene",
-      "verifiedAt": "2026-12-26T06:05:30.721Z",
+      "verifiedAt": "2026-12-26T20:10:50.244Z",
       "note": "&lt;p&gt;Ring in the new year with big hair, bigger hits, and a dance floor ready for it. Gigawatt 80s Band takes the stage at The Club at Prairie Falls for a night of nonstop 80s anthems. Grab your crew, dust off your b"
     },
     {
@@ -1091,7 +1032,7 @@
       "sourceUrl": "https://coeurdalene.org/events/2nd-friday-artwalk/2027-01-08/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Visit%20Coeur%20d'Alene%20Coeur%20d'Alene%20Idaho",
       "sourceLabel": "Visit Coeur d'Alene",
-      "verifiedAt": "2026-12-26T06:05:30.721Z",
+      "verifiedAt": "2026-12-26T20:10:50.244Z",
       "note": "&lt;p&gt;Free community event every second Friday of the month, year round. Stroll Downtown Coeur d’Alene from 5-8pm, enjoying gallery openings, pop-up art displays, live music, complimentary beverages, shopping and loca"
     },
     {
