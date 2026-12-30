@@ -1,85 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:16:17.542Z",
+  "generatedAt": "2026-12-30T06:42:40.704Z",
   "events": [
-    {
-      "id": "auto-pinots-cda-take-home-paint-kits-16f71ef9",
-      "title": "Take Home Paint Kits",
-      "startsAt": "2026-12-29T18:00:00.000Z",
-      "endsAt": "2026-12-29T20:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$31",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-29T00:38:15.558Z",
-      "note": "Sign up for Tue Dec 29, 2026 6:00-8:30PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
-      "id": "auto-cda-casino-30-375-tournament-tuesdays-490aa8ff",
-      "title": "$30,375 Tournament Tuesdays",
-      "startsAt": "2026-12-29T18:00:00.000Z",
-      "endsAt": "2026-12-30T03:00:00.000Z",
-      "venue": "Coeur d&#8217;Alene Casino Resort Hotel",
-      "address": "37914 S Nukwalqw Rd, Worley, ID, 83876",
-      "category": [
-        "community"
-      ],
-      "cost": "unknown",
-      "status": "unknown",
-      "sourceId": "cda-casino",
-      "sourceUrl": "https://www.cdacasino.com/event/30375-tournament-tuesdays/2026-12-29/",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
-      "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-29T00:38:15.558Z",
-      "note": "&lt;p&gt;TUESDAYS IN NOVEMBER & DECEMBER | 10 AM - 7 PM Play for free – Win up to $750 Extra Play Cash each Tuesday! The top scoring player in each tournament session wins $250 EPC. Plus, the day’s top three scoring play"
-    },
-    {
-      "id": "auto-pinots-cda-a-romantic-row-2674517d",
-      "title": "A Romantic Row",
-      "startsAt": "2026-12-29T18:30:00.000Z",
-      "endsAt": "2026-12-29T20:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$39",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/929744",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-09T01:53:25.565Z",
-      "note": "Sign up for Tue Dec 29, 2026 6:30-8:30PM - A Romantic Row. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
-    {
-      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-e075eea0",
-      "title": "Open Studio at Pinot's Palette",
-      "startsAt": "2026-12-29T18:30:00.000Z",
-      "endsAt": "2026-12-29T20:30:00.000Z",
-      "venue": "Pinot's Palette - Coeur d'Alene",
-      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
-      "category": [
-        "community"
-      ],
-      "cost": "paid",
-      "priceLabel": "$21",
-      "status": "available",
-      "sourceId": "pinots-cda",
-      "sourceUrl": "https://www.pinotspalette.com/cda/events/955112",
-      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
-      "sourceLabel": "Pinot's Palette Coeur d'Alene",
-      "verifiedAt": "2026-12-27T05:54:02.934Z",
-      "note": "Sign up for Tue Dec 29, 2026 6:30-8:30PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
-    },
     {
       "id": "auto-litefeet-adrenaline-line-dancing-lessons-and-social-every-tuesday-ff590729",
       "title": "AdrenaLINE – Line Dancing Lessons and Social Every Tuesday",
@@ -96,8 +17,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2026-12-29/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-29T22:14:54.167Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "&lt;p&gt;Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! Starting January 2027: $18 ($13&hellip;&lt;/p&gt;\\n"
     },
     {
       "id": "auto-litefeet-adrenaline-8211-line-dancing-lessons-and-social-every-tues-ba4094fa",
@@ -115,8 +36,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2026-12-29/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-29T00:38:15.558Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! Starting January 2027: $18 ($13 discounted). Location is 4029 W Riverb"
     },
     {
       "id": "auto-cda-casino-winning-wednesdays-2026-b9b49c86",
@@ -134,8 +55,28 @@
       "sourceUrl": "https://www.cdacasino.com/event/winning-wednesdays-2026/2026-12-30/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
       "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-29T00:38:15.558Z",
-      "note": "&lt;p&gt;WINNING WEDNESDAYS Add a wow factor to your day with Winning Wednesdays! Every Wednesday, Coeur Rewards members receive exclusive rewards and promotions. 2X Point Multiplier A Mystery Prize $5 Food or Beverage S"
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "&lt;p&gt;WINNING WEDNESDAYS Add a wow factor to your day with Winning Wednesdays! Every Wednesday, Coeur Rewards members receive exclusive rewards and promotions. 2X Point Multiplier A Mystery Prize $5 Food&hellip;&lt;/p"
+    },
+    {
+      "id": "auto-pinots-cda-take-home-paint-kits-f17f71a4",
+      "title": "Take Home Paint Kits",
+      "startsAt": "2026-12-30T13:00:00.000Z",
+      "endsAt": "2026-12-30T20:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$31",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/928765",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Sign up for Wed Dec 30, 2026 1:00-8:30PM - Take Home Paint Kits. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-5a78b996",
@@ -232,8 +173,8 @@
       "sourceUrl": "https://www.cdacasino.com/event/69000-boogie-night-bingo-giveaway/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=37914%20S%20Nukwalqw%20Rd%2C%20Worley%2C%20ID%2C%2083876",
       "sourceLabel": "Coeur d'Alene Casino Resort Hotel",
-      "verifiedAt": "2026-12-29T12:41:10.794Z",
-      "note": "&lt;p&gt;$69,000 Boogie Night Bingo Giveaway Thursday, December 31st Special Session Admission Opens | 12 PM Session Begins | 3 PM Guaranteed games. Bonanza $25,000, Pick 8 $10,000 and 20 regular games that all pay $1,00"
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "&lt;p&gt;$69,000 Boogie Night Bingo Giveaway Thursday, December 31st Special Session Admission Opens | 12 PM Session Begins | 3 PM Guaranteed games. Bonanza $25,000, Pick 8 $10,000 and 20 regular&hellip;&lt;/p&gt;\\n"
     },
     {
       "id": "auto-pinots-cda-violet-stardust-201b8eb2",
@@ -331,7 +272,7 @@
       "sourceUrl": "https://coeurdalene.org/events/new-years-eve-feat-gigawatt-80s-band/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=3200%20N%20Spokane%20St%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "Visit Coeur d'Alene",
-      "verifiedAt": "2026-12-29T22:16:17.542Z",
+      "verifiedAt": "2026-12-30T06:42:40.704Z",
       "note": "&lt;p&gt;Ring in the new year with big hair, bigger hits, and a dance floor ready for it. Gigawatt 80s Band takes the stage at The Club at Prairie Falls for a night of nonstop 80s anthems. Grab your crew, dust off your b"
     },
     {
@@ -636,6 +577,26 @@
       "note": "Sign up for Sun Jan 03, 2027 3:00-5:30PM - Klimt Style Dragonfly. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
+      "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-6940f486",
+      "title": "Open Studio at Pinot's Palette",
+      "startsAt": "2027-01-03T15:00:00.000Z",
+      "endsAt": "2027-01-03T17:30:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$21",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/955112",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Sign up for Sun Jan 03, 2027 3:00-5:30PM - Open Studio at Pinot's Palette. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-9713eec9",
       "title": "Open Studio at Pinot's Palette",
       "startsAt": "2027-01-04T13:00:00.000Z",
@@ -732,8 +693,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2027-01-05/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-29T22:14:54.167Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! Starting January 2027: $18 ($13 discounted). Location is 4029 W Riverb"
     },
     {
       "id": "auto-pinots-cda-open-studio-at-pinot-s-palette-687ee3b0",
@@ -953,7 +914,7 @@
       "sourceUrl": "https://coeurdalene.org/events/2nd-friday-artwalk/2027-01-08/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Visit%20Coeur%20d'Alene%20Coeur%20d'Alene%20Idaho",
       "sourceLabel": "Visit Coeur d'Alene",
-      "verifiedAt": "2026-12-29T22:16:17.542Z",
+      "verifiedAt": "2026-12-30T06:42:40.704Z",
       "note": "&lt;p&gt;Free community event every second Friday of the month, year round. Stroll Downtown Coeur d’Alene from 5-8pm, enjoying gallery openings, pop-up art displays, live music, complimentary beverages, shopping and loca"
     },
     {
@@ -1014,6 +975,26 @@
       "sourceLabel": "Pinot's Palette Coeur d'Alene",
       "verifiedAt": "2026-12-29T00:38:15.558Z",
       "note": "Sign up for Sat Jan 09, 2027 12:30-2:00PM - Crescent Moon Over the Beach. Join the paint and sip party at this Coeur d'Alene , ID studio."
+    },
+    {
+      "id": "auto-pinots-cda-mane-attraction-cf4a752d",
+      "title": "Mane Attraction",
+      "startsAt": "2027-01-09T15:30:00.000Z",
+      "endsAt": "2027-01-09T17:45:00.000Z",
+      "venue": "Pinot's Palette - Coeur d'Alene",
+      "address": "728 N 4th Street, Coeur d'Alene, ID, 83814",
+      "category": [
+        "community"
+      ],
+      "cost": "paid",
+      "priceLabel": "$39",
+      "status": "available",
+      "sourceId": "pinots-cda",
+      "sourceUrl": "https://www.pinotspalette.com/cda/events/944102",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=728%20N%204th%20Street%2C%20Coeur%20d'Alene%2C%20ID%2C%2083814",
+      "sourceLabel": "Pinot's Palette Coeur d'Alene",
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Sign up for Sat Jan 09, 2027 3:30-5:45PM - Mane Attraction. Join the paint and sip party at this Coeur d'Alene , ID studio."
     },
     {
       "id": "auto-litefeet-swingin-8217-saturday-dance-lessons-at-the-nashville-north-7035d6ad",
@@ -1093,8 +1074,8 @@
       "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2027-01-12/",
       "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
       "sourceLabel": "LiteFeet Dance",
-      "verifiedAt": "2026-12-29T22:14:54.167Z",
-      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027: $18 "
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! Starting January 2027: $18 ($13 discounted). Location is 4029 W Riverb"
     },
     {
       "id": "auto-litefeet-west-coast-swing-lessons-038-social-dance-post-falls-id-a35b6e8f",
@@ -1235,6 +1216,46 @@
       "sourceLabel": "LiteFeet Dance",
       "verifiedAt": "2026-12-29T22:14:54.167Z",
       "note": "Dance off those Monday Blues, and get ready for your new favorite night of the week! Monday&#8217;s theme: Musicality and Connection! Join us every Monday! $15 ($10 discounted) through Dec 31, 2026. Starting January 2027"
+    },
+    {
+      "id": "auto-litefeet-kids-and-teens-hip-hop-classes-37fc128f",
+      "title": "Kids and Teens Hip Hop Classes",
+      "startsAt": "2027-01-20T00:00:00.000Z",
+      "endsAt": "2027-01-20T02:00:00.000Z",
+      "venue": "LiteFeet Dance",
+      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
+      "category": [
+        "live-music",
+        "family",
+        "date-night"
+      ],
+      "cost": "unknown",
+      "status": "unknown",
+      "sourceId": "litefeet",
+      "sourceUrl": "https://mylitefeet.com/classes/kids-and-teens-hip-hop-classes/2027-01-19/",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
+      "sourceLabel": "LiteFeet Dance",
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Holiday break: no classes Nov 24 through Dec 31, 2026. Classes return Tuesday, January 5, 2027. Kids & Teens Hip Hop with Ava Turn up the music and let your dancer find their groove! Ava’s hip hop classes are a fun place"
+    },
+    {
+      "id": "auto-litefeet-adrenaline-8211-line-dancing-lessons-and-social-every-tues-92731c2d",
+      "title": "AdrenaLINE &#8211; Line Dancing Lessons and Social Every Tuesday",
+      "startsAt": "2027-01-20T02:00:00.000Z",
+      "endsAt": "2027-01-20T06:00:00.000Z",
+      "venue": "LiteFeet Dance",
+      "address": "4029 W Riverbend Ave, Post Falls, ID, 83854",
+      "category": [
+        "community"
+      ],
+      "cost": "unknown",
+      "status": "unknown",
+      "sourceId": "litefeet",
+      "sourceUrl": "https://mylitefeet.com/classes/adrenaline-line-dance-lessons-and-social-every-tuesday-2-2/2027-01-19/",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=4029%20W%20Riverbend%20Ave%2C%20Post%20Falls%2C%20ID%2C%2083854",
+      "sourceLabel": "LiteFeet Dance",
+      "verifiedAt": "2026-12-30T06:41:25.035Z",
+      "note": "Join us every Tuesday at 6:00 PM for Line Dancing Lessons! Class followed by dance social. Enjoy Country, Hip Hop, Pop style choreographies and more! Starting January 2027: $18 ($13 discounted). Location is 4029 W Riverb"
     }
   ]
 }
