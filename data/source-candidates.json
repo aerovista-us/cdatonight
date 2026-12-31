@@ -1,6 +1,113 @@
 {
-  "generatedAt": "2026-12-09T17:58:22.753Z",
+  "generatedAt": "2026-12-31T06:36:53.942Z",
   "candidates": [
+    {
+      "domain": "cdaresort.com",
+      "name": "The Coeur d&#8217;Alene Resort",
+      "url": "https://www.cdaresort.com/",
+      "status": "review-ready",
+      "score": 72,
+      "firstSeen": "2026-08-23T00:16:20.706Z",
+      "lastSeen": "2026-12-31T06:36:53.942Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Resort&#8217;s 40th Anniversary Celebration",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "The Coeur d&#8217;Alene Resort&#8217;s 40th Anniversary Celebration"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Live Music at Marina Cantina",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Live Music at Marina Cantina"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Whiskey Barrel Weekend 2026",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Whiskey Barrel Weekend 2026"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Shipwrecked at The Cedars: A Haunted Dining Experience",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Shipwrecked at The Cedars: A Haunted Dining Experience"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Monster’s Ball Halloween Party 2026",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Monster’s Ball Halloween Party 2026"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Holiday Light Show",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "The Holiday Light Show"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Christmas Show: My Favorite Things",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "The Coeur d&#8217;Alene Christmas Show: My Favorite Things"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Resort Holiday Light Show 2026",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "The Coeur d&#8217;Alene Resort Holiday Light Show 2026"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Beverly&#8217;s Leonetti Cellar & FIGGINS Wine Dinner",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Beverly&#8217;s Leonetti Cellar & FIGGINS Wine Dinner"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Hot Winter Nights 2026",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "Hot Winter Nights 2026"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort"
+        },
+        {
+          "signature": "visit-cda|organizer|https://www.cdaresort.com/|January &#8220;Fresh Start Detox&#8221; Live Well Retreat at The Coeur d&#8217;Alene Resort",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.cdaresort.com/",
+          "eventTitle": "January &#8220;Fresh Start Detox&#8221; Live Well Retreat at The Coeur d&#8217;Alene Resort"
+        }
+      ]
+    },
     {
       "domain": "prairiefallsgolfclub.com",
       "name": "The Club at Prairie Falls",
@@ -105,105 +212,6 @@
           "kind": "organizer",
           "url": "https://www.prairiefallsgolfclub.com/",
           "eventTitle": "New Years Eve feat. Gigawatt 80s Band"
-        }
-      ]
-    },
-    {
-      "domain": "cdaresort.com",
-      "name": "The Coeur d&#8217;Alene Resort",
-      "url": "https://www.cdaresort.com/",
-      "status": "review-ready",
-      "score": 66,
-      "firstSeen": "2026-08-23T00:16:20.706Z",
-      "lastSeen": "2026-12-03T18:15:38.424Z",
-      "evidence": [
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Resort&#8217;s 40th Anniversary Celebration",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "The Coeur d&#8217;Alene Resort&#8217;s 40th Anniversary Celebration"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Live Music at Marina Cantina",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Live Music at Marina Cantina"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Whiskey Barrel Weekend 2026",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Whiskey Barrel Weekend 2026"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Shipwrecked at The Cedars: A Haunted Dining Experience",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Shipwrecked at The Cedars: A Haunted Dining Experience"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Monster’s Ball Halloween Party 2026",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Monster’s Ball Halloween Party 2026"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Holiday Light Show",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "The Holiday Light Show"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Christmas Show: My Favorite Things",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "The Coeur d&#8217;Alene Christmas Show: My Favorite Things"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|The Coeur d&#8217;Alene Resort Holiday Light Show 2026",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "The Coeur d&#8217;Alene Resort Holiday Light Show 2026"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Beverly&#8217;s Leonetti Cellar & FIGGINS Wine Dinner",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Beverly&#8217;s Leonetti Cellar & FIGGINS Wine Dinner"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|Hot Winter Nights 2026",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "Hot Winter Nights 2026"
-        },
-        {
-          "signature": "visit-cda|organizer|https://www.cdaresort.com/|VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort",
-          "fromSourceId": "visit-cda",
-          "fromSourceName": "Visit Coeur d'Alene",
-          "kind": "organizer",
-          "url": "https://www.cdaresort.com/",
-          "eventTitle": "VIVA 2027: NYE Spectacular at The Coeur d&#8217;Alene Resort"
         }
       ]
     },
