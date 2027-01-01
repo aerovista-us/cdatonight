@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:36:53.942Z",
+  "generatedAt": "2027-01-01T22:18:03.383Z",
   "candidates": [
     {
       "domain": "cdaresort.com",
@@ -476,6 +476,25 @@
           "kind": "organizer",
           "url": "https://www.spaboatrentals.com/",
           "eventTitle": "WInter SpaPlunge Experience"
+        }
+      ]
+    },
+    {
+      "domain": "1strc.org",
+      "name": "1st Responder Conferences",
+      "url": "https://www.1strc.org/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2027-01-01T22:18:03.383Z",
+      "lastSeen": "2027-01-01T22:18:03.383Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://www.1strc.org/|1st Responder Mental Health & Wellness Conference",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.1strc.org/",
+          "eventTitle": "1st Responder Mental Health & Wellness Conference"
         }
       ]
     },
