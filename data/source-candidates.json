@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:18:03.383Z",
+  "generatedAt": "2027-01-02T06:36:11.647Z",
   "candidates": [
     {
       "domain": "cdaresort.com",
@@ -723,6 +723,25 @@
           "kind": "organizer",
           "url": "https://snridaho.org/",
           "eventTitle": "Gems and Jeans Fundraiser to benefit Specialized Needs Recreation"
+        }
+      ]
+    },
+    {
+      "domain": "son-cda.com",
+      "name": "Sons of Norway",
+      "url": "https://www.son-cda.com/",
+      "status": "candidate",
+      "score": 6,
+      "firstSeen": "2027-01-02T06:36:11.647Z",
+      "lastSeen": "2027-01-02T06:36:11.647Z",
+      "evidence": [
+        {
+          "signature": "visit-cda|organizer|https://www.son-cda.com/|Sons of Norway Craft and Culture Fair",
+          "fromSourceId": "visit-cda",
+          "fromSourceName": "Visit Coeur d'Alene",
+          "kind": "organizer",
+          "url": "https://www.son-cda.com/",
+          "eventTitle": "Sons of Norway Craft and Culture Fair"
         }
       ]
     },
